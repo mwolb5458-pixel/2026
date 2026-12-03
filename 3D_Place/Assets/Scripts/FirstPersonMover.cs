@@ -43,5 +43,5 @@ public class FirstPersonMover : MonoBehaviour
     { lookInput = value.Get<Vector2>(); }
 
     public void OnAttack(InputValue value)
-    { Cursor.lockState = CursorLockMode.Locked; }
+    { if (canMove) Cursor.lockState = CursorLockMode.Locked; }
 }
