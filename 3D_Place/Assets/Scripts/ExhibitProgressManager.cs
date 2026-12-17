@@ -67,7 +67,7 @@ public class ExhibitProgressManager : MonoBehaviour
     {
         if (completeText == null) yield break;
 
-        completeText.text = "내용을 다 봤습니다. TAB을 눌러 타이틀로 이동하세요";
+        completeText.text = "내용을 모두 확인하였습니다 뒷문으로 퇴장하거나, TAB을 눌러 퇴장해주세요.";
         completeText.gameObject.SetActive(true);
 
         if (completeCanvasGroup != null)
@@ -75,7 +75,7 @@ public class ExhibitProgressManager : MonoBehaviour
             completeCanvasGroup.alpha = 1f;
         }
 
-        // 4초 대기
+        // 6초 대기
         yield return new WaitForSeconds(visibleDuration);
 
         // 페이드 아웃
